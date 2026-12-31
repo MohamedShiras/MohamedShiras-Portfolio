@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+# The CV lists referees' phone numbers and emails. Delete the next line once they are removed.
+Disallow: /assets/MohamedShirasCV.pdf
+
+Sitemap: https://mohamedshiras.github.io/MohamedShiras-Portfolio/sitemap.xml
